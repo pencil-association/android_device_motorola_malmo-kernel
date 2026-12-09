@@ -1,0 +1,6 @@
+Firmware: Motorola XT2427-3 RETIN W1UOS36H.35-39-8
+Kernel headers: Niyush-04/android_device_motorola_malmo 03c8e22c2bdef0b37be42658ab0e6c20d6c25354
+baef919029f01159aaf488a149e4b95800e43a5733d30bbe349e2acfe70644eb  6.1/Image
+c9ac68be7b49796cf68689add4d4ea4fd9f74fdbbfa5c60dcaf5dfa59d294255  6.1/dtb/blair-malmo-base.dtb
+e9ba513786b85a9847c77c8cb971523ead156a000ace5c0b388e609e79dbed2b  6.1/dtbo.img
+532589ef95693970c19db1b9e12d59a7d500aab298a8aed20f053c3d76948392  6.1/kernel-uapi-headers.tar.gz
