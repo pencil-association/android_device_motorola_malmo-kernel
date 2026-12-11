@@ -237,8 +237,6 @@ touchscreen_mmi.ko
 goodix_brl_mmi.ko
 focaltech_v3_4.ko
 aw_haptic_hv_v1_5.ko
-goodix_fod_mmi.ko
-anc_fps_mmi.ko
 sx937x_sar.ko
 awinic_sar.ko
 sc8541_mmi_iio.ko
